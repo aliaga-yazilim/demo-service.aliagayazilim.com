@@ -1,0 +1,10 @@
+{
+  "/en/book": {
+    "destination": "/en/appointment",
+    "statusCode": 301
+  },
+  "/online-randevu": {
+    "destination": "/randevu",
+    "statusCode": 301
+  }
+}
